@@ -1,0 +1,12 @@
+# Database connection
+connexion.php
+
+# SQL files
+*.sql
+
+# Environment files
+.env
+
+# Dependencies
+/vendor
+/node_modules
